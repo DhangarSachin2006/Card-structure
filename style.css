@@ -1,0 +1,54 @@
+/*
+ * styles.css
+ * Contains all the CSS rules for the card layout.
+ */
+body {
+    font-family: Arial, sans-serif;
+    /* This centering uses flexbox, which is necessary for a good layout. 
+       Note: The original request used float for the *card content* layout, 
+       but centering the card itself is easiest with flexbox on the body. */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.card-container {
+    border: 2px solid black;
+    padding: 20px;
+    width: 800px; /* Adjust width as needed */
+    background-color: #fefee0; /* Light yellow background */
+    /* Clearfix to contain the floated elements */
+    overflow: hidden; /* This is a common clearfix technique */
+}
+
+.card-image {
+    float: right; /* Floats the image to the right */
+    margin-left: 20px; /* Adds space between text and image */
+    width: 300px; /* Adjust image width as needed */
+    height: auto; /* Maintain aspect ratio */
+    display: block;
+    justify-content: right; /* Removes extra space below image */
+}
+
+.card-title {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card-text {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Basic image styling to ensure it fits */
+.card-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
